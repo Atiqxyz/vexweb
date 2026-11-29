@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="policies.css">
 </head>
-<body>
+<body class="docs-page">
 <header class="site-header">
   <a class="brand" href="index.html" aria-label="VEX home">VEX</a>
   <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><i></i><i></i></button>
@@ -26,29 +26,33 @@
   </nav>
 </header>
 
-<main class="policies-main">
-  <section class="policies-hero">
-    <p class="mono accent-text">VEX / PROJECT INFORMATION</p>
-    <h1>Clear rules.<br><em>Open development.</em></h1>
-    <p>These pages explain the basic terms for using VEXWeb, how this site handles visitor information, the standards expected in VEX community spaces, and how to report a security issue.</p>
-    <div class="policies-meta mono"><span>LAST UPDATED / NOVEMBER 30, 2026</span><span>INDEPENDENT PROJECT</span></div>
-  </section>
+<div class="docs-topbar policies-topbar">
+  <div class="docs-breadcrumb"><a href="index.html">VEX</a><span>/</span><strong>Policies</strong><span>/</span><span>Project information</span></div>
+  <span class="policies-topbar-meta mono">PROJECT POLICIES / UPDATED 30 NOV 2026</span>
+</div>
 
-  <div class="policies-layout">
-    <aside class="policies-nav" aria-label="Policy sections">
-      <p class="mono">ON THIS PAGE</p>
-      <a href="#terms">01 / Terms of use</a>
-      <a href="#privacy">02 / Privacy notice</a>
-      <a href="#conduct">03 / Code of conduct</a>
-      <a href="#security">04 / Security reporting</a>
-      <div class="policies-nav-note">
-        <span class="mono">PROJECT STATUS</span>
-        <p>VEX is experimental and under active development. Its implementation and documentation can change.</p>
+<main class="policies-layout">
+    <aside class="docs-sidebar policies-nav" aria-label="Policy sections">
+      <div class="sidebar-heading mono">PROJECT POLICIES <span>2026</span></div>
+      <div class="docs-search-hint">Browse the project's terms, privacy practices, community standards, and reporting guidance.</div>
+      <nav class="policies-nav-links" aria-label="Policy sections">
+        <a class="docs-nav-link" href="#terms">Terms of Use</a>
+        <a class="docs-nav-link" href="#privacy">Privacy Notice</a>
+        <a class="docs-nav-link" href="#conduct">Code of Conduct</a>
+        <a class="docs-nav-link" href="#security">Security Reporting</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <span class="mono">PROJECT INBOX</span>
+        <p>Questions, community concerns, and private security reports.</p>
+        <a href="mailto:vexopensource@gmail.com">vexopensource@gmail.com ↗</a>
       </div>
     </aside>
 
-    <article class="policies-content">
-      <section class="policy-section" id="terms">
+    <article class="docs-article policies-content">
+      <div class="article-kicker mono">VEX / POLICIES / OVERVIEW</div>
+      <div class="article-heading-row"><div><h1>Project policies</h1><p class="article-lede">Terms of use, privacy information, community standards, and security reporting for the VEX project.</p></div><span class="version-chip">UPDATED · 30 NOV 2026</span></div>
+      <div class="doc-notice"><span class="notice-mark">i</span><p><strong>VEX is experimental and independently maintained.</strong> These policies describe the project's current website and community practices. They may be revised as the website and project evolve.</p></div>
+      <section class="doc-section policy-section" id="terms">
         <p class="policy-kicker mono">POLICY / 01</p>
         <h2>Terms of Use</h2>
         <p class="policy-updated">Effective November 30, 2026</p>
@@ -72,7 +76,7 @@
         <p>Nothing in these terms removes rights or protections that cannot lawfully be excluded where you live.</p>
       </section>
 
-      <section class="policy-section" id="privacy">
+      <section class="doc-section policy-section" id="privacy">
         <p class="policy-kicker mono">POLICY / 02</p>
         <h2>Privacy Notice</h2>
         <p class="policy-updated">Effective November 30, 2026</p>
@@ -93,13 +97,13 @@
         <p>Links to GitHub and other external websites take you to services operated by others. Their privacy practices are governed by their own notices, not this one.</p>
 
         <h3>Your choices and questions</h3>
-        <p>You can clear the website's local storage using your browser's site-data controls. You can also use browser settings or extensions to limit external font requests; the site may then display a fallback font. For a privacy question about VEXWeb, contact a project maintainer using the contact information on the <a href="about.html#people">About page</a>.</p>
+        <p>You can clear the website's local storage using your browser's site-data controls. You can also use browser settings or extensions to limit external font requests; the site may then display a fallback font. For a privacy question about VEXWeb, email <a href="mailto:vexopensource@gmail.com">vexopensource@gmail.com</a>.</p>
 
         <h3>Changes to this notice</h3>
         <p>If the site adds accounts, forms, analytics, advertising, or other features that materially change its data practices, this notice should be updated before or when those features are introduced.</p>
       </section>
 
-      <section class="policy-section" id="conduct">
+      <section class="doc-section policy-section" id="conduct">
         <p class="policy-kicker mono">POLICY / 03</p>
         <h2>Code of Conduct</h2>
         <p class="policy-updated">Effective November 30, 2026</p>
@@ -120,17 +124,17 @@
         <p>Harassment, discriminatory conduct, threats, intimidation, personal attacks, deliberate disruption, unwanted sexual attention, and sharing another person's private information without consent are not acceptable. Repeatedly derailing project spaces or targeting contributors is also not acceptable.</p>
 
         <h3>Reporting and enforcement</h3>
-        <p>To report a concern, contact a project maintainer using the contact information on the <a href="about.html#people">About page</a>. Please do not post sensitive reports in a public issue or discussion. Include enough context for the maintainers to understand what happened. Reports will be handled discreetly and shared only as needed to review and respond.</p>
+        <p>To report a concern, email <a href="mailto:vexopensource@gmail.com?subject=VEX%20Code%20of%20Conduct%20Report">vexopensource@gmail.com</a>. Please do not post sensitive reports in a public issue or discussion. Include enough context for the maintainers to understand what happened. Reports will be handled discreetly and shared only as needed to review and respond.</p>
         <p>Maintainers may remove content or take other action they consider appropriate, including a warning, temporary restriction, or permanent exclusion from project spaces. Decisions will consider the context and seriousness of the conduct. This code may be updated as the VEX community grows.</p>
       </section>
 
-      <section class="policy-section" id="security">
+      <section class="doc-section policy-section" id="security">
         <p class="policy-kicker mono">POLICY / 04</p>
         <h2>Security Reporting</h2>
         <p class="policy-updated">Effective November 30, 2026</p>
 
         <h3>Report privately</h3>
-        <p>If you believe you have found a security vulnerability in VEX or VEXWeb, please contact a project maintainer using the contact information on the <a href="about.html#people">About page</a>. Do not publish details in a public issue, pull request, or discussion before the maintainers have had a reasonable opportunity to review the report.</p>
+        <p>If you believe you have found a security vulnerability in VEX or VEXWeb, email <a href="mailto:vexopensource@gmail.com?subject=VEX%20Security%20Report">vexopensource@gmail.com</a>. Do not publish details in a public issue, pull request, or discussion before the maintainers have had a reasonable opportunity to review the report.</p>
 
         <h3>What to include</h3>
         <p>Where possible, include the affected project or component, the relevant version or commit, a concise description of the issue, its potential impact, and steps that allow the maintainers to understand and reproduce it safely. Do not include passwords, access tokens, private keys, or other people's personal data.</p>
@@ -142,12 +146,11 @@
         <p>The VEX project is independently maintained and does not currently promise a formal response time, security bounty, or supported-version schedule. The maintainers will review reports as project capacity allows and may coordinate with the reporter on a responsible disclosure. Please allow time for investigation and a fix before making technical details public.</p>
       </section>
 
-      <div class="policy-contact">
-        <p class="mono">QUESTIONS ABOUT THESE POLICIES?</p>
-        <p>Contact the project maintainers through the <a href="about.html#people">VEX About page</a>, or visit the <a href="https://github.com/Atiqxyz/vex" target="_blank" rel="noopener noreferrer">VEX repository</a>.</p>
+      <div class="doc-callout policy-contact">
+        <strong>Questions or reports?</strong>
+        <p>Email the VEX project team at <a href="mailto:vexopensource@gmail.com">vexopensource@gmail.com</a>. For security issues, use the private reporting guidance above rather than opening a public issue.</p>
       </div>
     </article>
-  </div>
 </main>
 
 <footer class="footer">
