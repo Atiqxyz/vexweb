@@ -1,0 +1,185 @@
+/* VEX project policies page */
+.policies-main { background: var(--paper); }
+.policies-hero {
+  background: var(--bg);
+  color: #f5f4ee;
+  padding: 88px 10vw 34px;
+}
+.policies-hero h1 {
+  margin: 62px 0 28px;
+  font-size: clamp(62px, 10vw, 132px);
+  line-height: .9;
+  letter-spacing: -.09em;
+}
+.policies-hero h1 em {
+  color: var(--accent);
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.policies-hero > p:not(.mono) {
+  max-width: 650px;
+  margin: 0 0 55px auto;
+  color: #b9bab1;
+  font-size: 15px;
+  line-height: 1.9;
+}
+.policies-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 17px 0 0;
+  border-top: 1px solid #41433a;
+  color: #92948a;
+  font-size: 8px;
+}
+.policies-layout {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 760px);
+  justify-content: center;
+  gap: clamp(35px, 6vw, 90px);
+  padding: 65px 7vw 110px;
+}
+.policies-nav {
+  position: sticky;
+  top: 115px;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 0 18px 22px 0;
+  border-right: 1px solid #d2d3c9;
+}
+.policies-nav > p {
+  margin: 0 0 15px;
+  color: #85877d;
+  font-size: 9px;
+}
+.policies-nav > a {
+  padding: 9px 10px;
+  border-left: 2px solid transparent;
+  color: #55574f;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.policies-nav > a:hover {
+  border-left-color: #a2bf2c;
+  background: #e8edcf;
+  color: var(--ink);
+}
+.policies-nav-note {
+  border-top: 1px solid #d2d3c9;
+  margin-top: 25px;
+  padding-top: 17px;
+}
+.policies-nav-note .mono {
+  color: #85877d;
+  font-size: 8px;
+}
+.policies-nav-note p {
+  color: #62645c;
+  font-size: 11px;
+  line-height: 1.75;
+}
+.policies-content {
+  min-width: 0;
+  color: var(--ink);
+}
+.policy-section {
+  padding: 0 0 48px;
+  margin: 0 0 48px;
+  border-bottom: 1px solid #d2d3c9;
+  scroll-margin-top: 105px;
+}
+.policy-kicker {
+  color: #8aa51f;
+  font-size: 9px;
+  margin: 0 0 14px;
+}
+.policy-section h2 {
+  font-size: clamp(35px, 4vw, 49px);
+  line-height: 1.1;
+  letter-spacing: -.065em;
+  margin: 0 0 7px;
+}
+.policy-updated {
+  color: #888a80;
+  font: 9px var(--mono);
+  margin: 0 0 33px;
+}
+.policy-section h3 {
+  color: var(--ink);
+  font-size: 16px;
+  letter-spacing: -.025em;
+  margin: 27px 0 8px;
+}
+.policy-section p,
+.policy-section li {
+  color: #5b5d55;
+  font-size: 13px;
+  line-height: 1.9;
+}
+.policy-section p { margin: 0 0 14px; }
+.policy-section ul {
+  padding-left: 20px;
+  margin: 8px 0 18px;
+}
+.policy-section li { padding: 3px 0; }
+.policy-section a,
+.policy-contact a {
+  color: #526b08;
+  text-decoration: underline;
+  text-decoration-color: #b9c77e;
+  text-underline-offset: 3px;
+}
+.policy-section a:hover,
+.policy-contact a:hover { color: #22251a; }
+.policy-section code {
+  padding: 2px 5px;
+  background: #e5e6dd;
+  color: #272923;
+  font: .9em var(--mono);
+}
+.policy-contact {
+  padding: 25px 28px;
+  background: #dfff53;
+}
+.policy-contact .mono {
+  margin: 0 0 10px;
+  color: #59652c;
+  font-size: 8px;
+}
+.policy-contact p:last-child {
+  margin: 0;
+  color: #303322;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.policy-contact a { color: #303d08; text-decoration-color: #7e8e38; }
+@media (max-width: 800px) {
+  .policies-hero { padding: 72px 7vw 28px; }
+  .policies-hero h1 { margin-top: 52px; }
+  .policies-layout { grid-template-columns: 1fr; gap: 38px; padding: 45px 7vw 80px; }
+  .policies-nav {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 10px;
+    padding: 0 0 20px;
+    border-right: 0;
+    border-bottom: 1px solid #d2d3c9;
+  }
+  .policies-nav > p, .policies-nav-note { grid-column: 1 / -1; }
+  .policies-nav-note { margin-top: 12px; }
+}
+@media (max-width: 520px) {
+  .policies-hero { padding: 65px 6vw 24px; }
+  .policies-hero h1 { font-size: clamp(58px, 16vw, 85px); margin: 48px 0 25px; }
+  .policies-hero > p:not(.mono) { margin: 0 0 38px; font-size: 13px; }
+  .policies-meta { font-size: 7px; }
+  .policies-layout { padding: 38px 6vw 65px; }
+  .policy-section { padding-bottom: 35px; margin-bottom: 35px; scroll-margin-top: 85px; }
+  .policy-section h2 { font-size: 34px; }
+  .policy-section p, .policy-section li { font-size: 12px; }
+  .policy-section h3 { font-size: 15px; }
+  .policy-contact { padding: 21px; }
+}

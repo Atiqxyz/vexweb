@@ -7,8 +7,11 @@ The official VEX website, built as a lightweight multi-page static site.
 - `index.html` — homepage introducing VEX and its central ambition
 - `about.html` — philosophy, long-term direction, development status, and creators
 - `docs.html` — interactive programming-language reference with topic replacement, search, practical examples, and in-page section links
+- `policies.html` — terms of use, privacy notice, code of conduct, and security-reporting guidance
 
 ## Documentation portal
+
+The policies page collects the project's terms of use, privacy notice, community code of conduct, and responsible security-reporting guidance.
 
 The documentation page is organized like a language reference: topics are grouped in a left navigation, the selected article replaces the central content in place, and a right rail summarizes the topic and links to source documents. Search filters the available topics. Code examples have copy controls.
 
